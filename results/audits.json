@@ -1,0 +1,531 @@
+{
+ "precision": {
+  "ja_yt": {
+   "IDIOM": 57,
+   "OTHER": 1,
+   "MENTION": 2,
+   "n": 60,
+   "precision_idiom_or_mention": 0.983,
+   "precision_idiom_in_use": 0.95
+  },
+  "ko_yt": {
+   "IDIOM": 52,
+   "MENTION": 8,
+   "n": 60,
+   "precision_idiom_or_mention": 1.0,
+   "precision_idiom_in_use": 0.867
+  },
+  "yue_yt": {
+   "IDIOM": 58,
+   "MENTION": 2,
+   "n": 60,
+   "precision_idiom_or_mention": 1.0,
+   "precision_idiom_in_use": 0.967
+  },
+  "zh_emilia": {
+   "IDIOM": 55,
+   "MENTION": 5,
+   "n": 60,
+   "precision_idiom_or_mention": 1.0,
+   "precision_idiom_in_use": 0.917
+  },
+  "zh_yt": {
+   "IDIOM": 60,
+   "n": 60,
+   "precision_idiom_or_mention": 1.0,
+   "precision_idiom_in_use": 1.0
+  }
+ },
+ "falsefriends_consensus_subset": {
+  "idioms": 18,
+  "confirmed_both_languages": 2,
+  "confirmed_keys": [
+   "八方美人",
+   "横说竖说"
+  ],
+  "audited_keys": [
+   "一长一短",
+   "三位一体",
+   "三皇五帝",
+   "不可思议",
+   "东西南北",
+   "五脏六腑",
+   "人事不省",
+   "以心传心",
+   "八方美人",
+   "单刀直入",
+   "各个击破",
+   "多多益善",
+   "新陈代谢",
+   "横说竖说",
+   "神经过敏",
+   "虚虚实实",
+   "试行错误",
+   "起死回生"
+  ],
+  "any_other_sense_line": 1
+ },
+ "falsefriends_per_idiom": {
+  "一朝一夕": {
+   "ja_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "一泻千里": {
+   "zh_emilia": {
+    "MATCHES_OWN_SENSE": 2,
+    "UNCLEAR": 2
+   },
+   "ko_yt": {
+    "MATCHES_OWN_SENSE": 4
+   }
+  },
+  "一长一短": {
+   "zh_emilia": {
+    "MATCHES_OWN_SENSE": 1,
+    "UNCLEAR": 3
+   },
+   "ja_yt": {
+    "MATCHES_OWN_SENSE": 4
+   },
+   "ko_yt": {
+    "MATCHES_OWN_SENSE": 4
+   }
+  },
+  "三位一体": {
+   "zh_emilia": {
+    "UNCLEAR": 4
+   },
+   "ko_yt": {
+    "MATCHES_OWN_SENSE": 4
+   }
+  },
+  "三皇五帝": {
+   "zh_emilia": {
+    "UNCLEAR": 4
+   },
+   "ko_yt": {
+    "UNCLEAR": 4
+   }
+  },
+  "不可思议": {
+   "ko_yt": {
+    "UNCLEAR": 4
+   },
+   "ja_yt": {
+    "UNCLEAR": 3
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "东西南北": {
+   "ko_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "九死一生": {
+   "ko_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "五脏六腑": {
+   "ko_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   },
+   "ja_yt": {
+    "UNCLEAR": 4
+   }
+  },
+  "人事不省": {
+   "ko_yt": {
+    "UNCLEAR": 3
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "以夷制夷": {
+   "zh_emilia": {
+    "UNCLEAR": 3,
+    "MATCHES_OTHER_SENSE": 1
+   },
+   "ko_yt": {
+    "UNCLEAR": 3,
+    "MATCHES_OWN_SENSE": 1
+   }
+  },
+  "以心传心": {
+   "ja_yt": {
+    "MATCHES_OWN_SENSE": 4
+   },
+   "zh_emilia": {
+    "MATCHES_OTHER_SENSE": 2,
+    "UNCLEAR": 2
+   },
+   "ko_yt": {
+    "UNCLEAR": 2,
+    "MATCHES_OWN_SENSE": 2
+   }
+  },
+  "八方美人": {
+   "ko_yt": {
+    "MATCHES_OWN_SENSE": 4
+   },
+   "ja_yt": {
+    "MATCHES_OWN_SENSE": 2,
+    "UNCLEAR": 2
+   }
+  },
+  "切磋琢磨": {
+   "ja_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "千军万马": {
+   "ko_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "单刀直入": {
+   "ja_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   },
+   "ko_yt": {
+    "UNCLEAR": 4
+   }
+  },
+  "反面教师": {
+   "ko_yt": {
+    "UNCLEAR": 4
+   },
+   "ja_yt": {
+    "UNCLEAR": 4
+   }
+  },
+  "各个击破": {
+   "ko_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "喜怒哀乐": {
+   "ko_yt": {
+    "UNCLEAR": 4
+   },
+   "ja_yt": {
+    "UNCLEAR": 4
+   }
+  },
+  "多多益善": {
+   "ko_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "大器晚成": {
+   "zh_emilia": {
+    "UNCLEAR": 4
+   },
+   "ko_yt": {
+    "UNCLEAR": 4
+   }
+  },
+  "天真烂漫": {
+   "ko_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   },
+   "ja_yt": {
+    "UNCLEAR": 3
+   }
+  },
+  "实事求是": {
+   "ko_yt": {
+    "UNCLEAR": 2,
+    "MATCHES_OWN_SENSE": 2
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "富国强兵": {
+   "zh_emilia": {
+    "UNCLEAR": 4
+   },
+   "ko_yt": {
+    "UNCLEAR": 4
+   }
+  },
+  "急转直下": {
+   "ja_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "意思表示": {
+   "ko_yt": {
+    "UNCLEAR": 4
+   },
+   "ja_yt": {
+    "MATCHES_OWN_SENSE": 4
+   }
+  },
+  "战战兢兢": {
+   "ko_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "新陈代谢": {
+   "ko_yt": {
+    "UNCLEAR": 4
+   },
+   "ja_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "既成事实": {
+   "ja_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "春夏秋冬": {
+   "ko_yt": {
+    "UNCLEAR": 4
+   },
+   "ja_yt": {
+    "UNCLEAR": 4
+   }
+  },
+  "是是非非": {
+   "zh_emilia": {
+    "MATCHES_OTHER_SENSE": 4
+   },
+   "ko_yt": {
+    "UNCLEAR": 4
+   }
+  },
+  "朝三暮四": {
+   "zh_emilia": {
+    "MATCHES_OWN_SENSE": 3,
+    "UNCLEAR": 1
+   },
+   "ko_yt": {
+    "UNCLEAR": 4
+   }
+  },
+  "森罗万象": {
+   "ko_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "横说竖说": {
+   "zh_emilia": {
+    "MATCHES_OWN_SENSE": 4
+   },
+   "ko_yt": {
+    "MATCHES_OWN_SENSE": 4
+   }
+  },
+  "流言蜚语": {
+   "zh_emilia": {
+    "UNCLEAR": 4
+   },
+   "ko_yt": {
+    "UNCLEAR": 4
+   }
+  },
+  "浑然一体": {
+   "ko_yt": {
+    "UNCLEAR": 3,
+    "MATCHES_OTHER_SENSE": 1
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "渐入佳境": {
+   "ko_yt": {
+    "MATCHES_OWN_SENSE": 3,
+    "UNCLEAR": 1
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "生老病死": {
+   "ko_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "电光石火": {
+   "ko_yt": {
+    "MATCHES_OWN_SENSE": 3,
+    "UNCLEAR": 1
+   },
+   "ja_yt": {
+    "MATCHES_OWN_SENSE": 3,
+    "UNCLEAR": 1
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "疾风迅雷": {
+   "ja_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "相乘效果": {
+   "ko_yt": {
+    "UNCLEAR": 3
+   },
+   "ja_yt": {
+    "UNCLEAR": 4
+   }
+  },
+  "知彼知己": {
+   "zh_emilia": {
+    "UNCLEAR": 4
+   },
+   "ko_yt": {
+    "UNCLEAR": 4
+   }
+  },
+  "神经过敏": {
+   "zh_emilia": {
+    "UNCLEAR": 2,
+    "MATCHES_OWN_SENSE": 2
+   },
+   "ko_yt": {
+    "UNCLEAR": 4
+   }
+  },
+  "虚虚实实": {
+   "ko_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "言语道断": {
+   "ja_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "试行错误": {
+   "ja_yt": {
+    "UNCLEAR": 4
+   },
+   "ko_yt": {
+    "UNCLEAR": 4
+   }
+  },
+  "起死回生": {
+   "zh_emilia": {
+    "MATCHES_OWN_SENSE": 3,
+    "UNCLEAR": 1
+   },
+   "ko_yt": {
+    "UNCLEAR": 3,
+    "MATCHES_OTHER_SENSE": 1
+   },
+   "ja_yt": {
+    "MATCHES_OWN_SENSE": 4
+   }
+  },
+  "适材适所": {
+   "ja_yt": {
+    "MATCHES_OWN_SENSE": 4
+   },
+   "ko_yt": {
+    "MATCHES_OTHER_SENSE": 3,
+    "UNCLEAR": 1
+   }
+  },
+  "镜花水月": {
+   "ja_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 4
+   }
+  },
+  "黄金时代": {
+   "ja_yt": {
+    "UNCLEAR": 4
+   },
+   "zh_emilia": {
+    "UNCLEAR": 2,
+    "MATCHES_OWN_SENSE": 2
+   }
+  }
+ },
+ "falsefriends": {
+  "lines": 432,
+  "line_labels": {
+   "UNCLEAR": 347,
+   "MATCHES_OWN_SENSE": 73,
+   "MATCHES_OTHER_SENSE": 12
+  },
+  "idioms": 50,
+  "idioms_confirmed_both_languages": 3,
+  "idioms_any_other_sense": 3,
+  "confirmed_keys": [
+   "一泻千里",
+   "八方美人",
+   "横说竖说"
+  ]
+ }
+}

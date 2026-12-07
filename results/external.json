@@ -1,0 +1,67 @@
+{
+ "tubelex_tokens": 36042002,
+ "subtlex_tokens": 33546516,
+ "inventory": 36886,
+ "tubelex": {
+  "idioms_found": 7539,
+  "alive_3plus": 4994,
+  "alive_share": 0.1354,
+  "vs_zh_yt": {
+   "n_heard_either": 7917,
+   "spearman": 0.377,
+   "alive_both": 996,
+   "alive_jaccard": 0.195,
+   "ext_alive_also_ours": 0.199
+  },
+  "vs_zh_emilia": {
+   "n_heard_either": 12867,
+   "spearman": 0.744,
+   "alive_both": 4819,
+   "alive_jaccard": 0.492,
+   "ext_alive_also_ours": 0.965
+  },
+  "shared_vs_only": {
+   "shared_alive": 789,
+   "shared_n": 2779,
+   "only_alive": 4205,
+   "only_n": 34107,
+   "odds_ratio": 2.82,
+   "or_ci95": [
+    2.58,
+    3.08
+   ],
+   "fisher_p": 2e-102
+  }
+ },
+ "subtlex": {
+  "idioms_found": 3586,
+  "alive_3plus": 2815,
+  "alive_share": 0.0763,
+  "vs_zh_yt": {
+   "n_heard_either": 4929,
+   "spearman": 0.04,
+   "alive_both": 773,
+   "alive_jaccard": 0.245,
+   "ext_alive_also_ours": 0.275
+  },
+  "vs_zh_emilia": {
+   "n_heard_either": 12301,
+   "spearman": 0.621,
+   "alive_both": 2779,
+   "alive_jaccard": 0.288,
+   "ext_alive_also_ours": 0.987
+  },
+  "shared_vs_only": {
+   "shared_alive": 452,
+   "shared_n": 2779,
+   "only_alive": 2363,
+   "only_n": 34107,
+   "odds_ratio": 2.61,
+   "or_ci95": [
+    2.34,
+    2.91
+   ],
+   "fisher_p": 8.2e-57
+  }
+ }
+}

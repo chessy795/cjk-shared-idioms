@@ -1,0 +1,505 @@
+{
+ "parse_errors": {
+  "haiku": 0,
+  "gemini": 0
+ },
+ "n_labels": {
+  "haiku": 4046,
+  "gemini": 4046
+ },
+ "excluded_pointer": 62,
+ "haiku_distribution": {
+  "zh-ja": {
+   "n": 351,
+   "six": {
+    "SAME": 290,
+    "BROADER": 20,
+    "NARROWER": 17,
+    "SHIFTED": 18,
+    "UNRELATED": 5,
+    "OPPOSITE": 1
+   },
+   "three": {
+    "S": 290,
+    "O": 37,
+    "D": 24
+   },
+   "drift_share": 0.174,
+   "polarity_differs": 15
+  },
+  "zh-ko": {
+   "n": 2275,
+   "six": {
+    "SAME": 1962,
+    "BROADER": 74,
+    "NARROWER": 103,
+    "SHIFTED": 107,
+    "UNRELATED": 15,
+    "OPPOSITE": 14
+   },
+   "three": {
+    "S": 1962,
+    "O": 177,
+    "D": 136
+   },
+   "drift_share": 0.138,
+   "polarity_differs": 97
+  },
+  "ja-ko": {
+   "n": 620,
+   "six": {
+    "NARROWER": 35,
+    "SAME": 548,
+    "BROADER": 19,
+    "SHIFTED": 17,
+    "OPPOSITE": 1
+   },
+   "three": {
+    "O": 54,
+    "S": 548,
+    "D": 18
+   },
+   "drift_share": 0.116,
+   "polarity_differs": 14
+  }
+ },
+ "haiku_mispair": {
+  "n": 90,
+  "flagged_D": 88,
+  "labels": {
+   "UNRELATED": 86,
+   "SHIFTED": 2,
+   "SAME": 2
+  }
+ },
+ "haiku_swap_all": {
+  "n": 648,
+  "exact": 0.931,
+  "three_way": 0.94,
+  "kappa_six": 0.726,
+  "kappa_three": 0.759
+ },
+ "haiku_swap_different_batch": {
+  "n": 615,
+  "exact": 0.927,
+  "three_way": 0.937,
+  "kappa_six": 0.713,
+  "kappa_three": 0.747
+ },
+ "haiku_swap_clean_batches": {
+  "n": 339,
+  "exact": 0.932,
+  "three_way": 0.944,
+  "kappa_six": 0.731,
+  "kappa_three": 0.774
+ },
+ "gemini_mispair": {
+  "n": 90,
+  "flagged_D": 90,
+  "labels": {
+   "UNRELATED": 89,
+   "OPPOSITE": 1
+  }
+ },
+ "gemini_swap_all": {
+  "n": 648,
+  "exact": 0.927,
+  "three_way": 0.927,
+  "kappa_six": 0.871,
+  "kappa_three": 0.865
+ },
+ "gemini_swap_different_batch": {
+  "n": 625,
+  "exact": 0.925,
+  "three_way": 0.925,
+  "kappa_six": 0.868,
+  "kappa_three": 0.861
+ },
+ "gemini_swap_clean_batches": {
+  "n": 648,
+  "exact": 0.927,
+  "three_way": 0.927,
+  "kappa_six": 0.871,
+  "kappa_three": 0.865
+ },
+ "cross_family": {
+  "zh-ja": {
+   "n": 142,
+   "raw_six": 0.739,
+   "kappa_six": 0.417,
+   "kappa_three": 0.403,
+   "kappa_binary": 0.429,
+   "alpha_three": 0.386,
+   "alpha_binary": 0.404,
+   "haiku_drift_share": 0.169,
+   "gemini_drift_share": 0.359
+  },
+  "zh-ko": {
+   "n": 295,
+   "raw_six": 0.753,
+   "kappa_six": 0.435,
+   "kappa_three": 0.468,
+   "kappa_binary": 0.474,
+   "alpha_three": 0.449,
+   "alpha_binary": 0.447,
+   "haiku_drift_share": 0.153,
+   "gemini_drift_share": 0.356
+  },
+  "ja-ko": {
+   "n": 147,
+   "raw_six": 0.789,
+   "kappa_six": 0.318,
+   "kappa_three": 0.308,
+   "kappa_binary": 0.315,
+   "alpha_three": 0.281,
+   "alpha_binary": 0.28,
+   "haiku_drift_share": 0.082,
+   "gemini_drift_share": 0.259
+  },
+  "all": {
+   "n": 584,
+   "raw_six": 0.759,
+   "kappa_six": 0.412,
+   "kappa_three": 0.424,
+   "kappa_binary": 0.435,
+   "alpha_three": 0.404,
+   "alpha_binary": 0.406,
+   "haiku_drift_share": 0.139,
+   "gemini_drift_share": 0.332,
+   "confusion_three_haiku_rows": {
+    "D>D": 30,
+    "D>O": 2,
+    "O>D": 8,
+    "O>O": 35,
+    "O>S": 6,
+    "S>D": 51,
+    "S>O": 68,
+    "S>S": 384
+   },
+   "prf_haiku_vs_gemini_three": {
+    "S": {
+     "precision": 0.763,
+     "recall": 0.985,
+     "f1": 0.86,
+     "support": 390
+    },
+    "O": {
+     "precision": 0.714,
+     "recall": 0.333,
+     "f1": 0.455,
+     "support": 105
+    },
+    "D": {
+     "precision": 0.938,
+     "recall": 0.337,
+     "f1": 0.496,
+     "support": 89
+    },
+    "macro_f1": 0.604
+   }
+  },
+  "zh-ja (all items)": {
+   "n": 351,
+   "raw_six": 0.726,
+   "kappa_six": 0.42,
+   "kappa_three": 0.421,
+   "kappa_binary": 0.45,
+   "alpha_three": 0.4,
+   "alpha_binary": 0.42,
+   "haiku_drift_share": 0.174,
+   "gemini_drift_share": 0.385
+  },
+  "zh-ko (all items)": {
+   "n": 2275,
+   "raw_six": 0.705,
+   "kappa_six": 0.365,
+   "kappa_three": 0.371,
+   "kappa_binary": 0.377,
+   "alpha_three": 0.333,
+   "alpha_binary": 0.324,
+   "haiku_drift_share": 0.138,
+   "gemini_drift_share": 0.397
+  },
+  "ja-ko (all items)": {
+   "n": 620,
+   "raw_six": 0.803,
+   "kappa_six": 0.453,
+   "kappa_three": 0.445,
+   "kappa_binary": 0.451,
+   "alpha_three": 0.427,
+   "alpha_binary": 0.426,
+   "haiku_drift_share": 0.116,
+   "gemini_drift_share": 0.289
+  },
+  "all (all items)": {
+   "n": 3246,
+   "raw_six": 0.726,
+   "kappa_six": 0.386,
+   "kappa_three": 0.389,
+   "kappa_binary": 0.398,
+   "alpha_three": 0.358,
+   "alpha_binary": 0.354,
+   "haiku_drift_share": 0.137,
+   "gemini_drift_share": 0.375
+  }
+ },
+ "polarity_agreement": {
+  "n": 584,
+  "raw": 0.954,
+  "kappa": 0.55
+ },
+ "final": {
+  "ja-ko|D|both_agree": 17,
+  "ja-ko|O|both_agree": 45,
+  "ja-ko|S|both_agree": 437,
+  "ja-ko|disputed|both_disagree": 121,
+  "zh-ja|D|both_agree": 22,
+  "zh-ja|O|both_agree": 24,
+  "zh-ja|S|both_agree": 212,
+  "zh-ja|disputed|both_disagree": 93,
+  "zh-ko|D|both_agree": 133,
+  "zh-ko|O|both_agree": 128,
+  "zh-ko|S|both_agree": 1365,
+  "zh-ko|disputed|both_disagree": 649
+ },
+ "drift_bounds": {
+  "zh-ja": {
+   "n": 351,
+   "not_same_lower": 0.162,
+   "not_same_upper": 0.396,
+   "D_lower": 0.063,
+   "D_upper": 0.179,
+   "consensus_S": 212,
+   "consensus_O": 24,
+   "consensus_D": 22,
+   "disputed": 93
+  },
+  "zh-ko": {
+   "n": 2275,
+   "not_same_lower": 0.135,
+   "not_same_upper": 0.4,
+   "D_lower": 0.058,
+   "D_upper": 0.217,
+   "consensus_S": 1365,
+   "consensus_O": 128,
+   "consensus_D": 133,
+   "disputed": 649
+  },
+  "ja-ko": {
+   "n": 620,
+   "not_same_lower": 0.11,
+   "not_same_upper": 0.295,
+   "D_lower": 0.027,
+   "D_upper": 0.094,
+   "consensus_S": 437,
+   "consensus_O": 45,
+   "consensus_D": 17,
+   "disputed": 121
+  },
+  "all": {
+   "n": 3246,
+   "not_same_lower": 0.133,
+   "not_same_upper": 0.38,
+   "D_lower": 0.053,
+   "D_upper": 0.189,
+   "consensus_S": 2014,
+   "consensus_O": 197,
+   "consensus_D": 172,
+   "disputed": 863
+  }
+ },
+ "risk_matrix": {
+  "zh-ja": {
+   "D|both": 1,
+   "D|neither": 10,
+   "D|one": 11,
+   "O|both": 2,
+   "O|neither": 9,
+   "O|one": 13,
+   "S|both": 20,
+   "S|neither": 67,
+   "S|one": 125
+  },
+  "zh-ko": {
+   "D|both": 2,
+   "D|neither": 73,
+   "D|one": 58,
+   "O|both": 13,
+   "O|neither": 63,
+   "O|one": 52,
+   "S|both": 68,
+   "S|neither": 637,
+   "S|one": 660
+  },
+  "ja-ko": {
+   "D|both": 1,
+   "D|neither": 13,
+   "D|one": 3,
+   "O|both": 3,
+   "O|neither": 27,
+   "O|one": 15,
+   "S|both": 52,
+   "S|neither": 291,
+   "S|one": 94
+  }
+ },
+ "n_haiku_only": 0,
+ "drift_vs_spoken": {
+  "consensus": {
+   "both_vs_notboth": {
+    "table_drift_nodrift": [
+     [
+      22,
+      140
+     ],
+     [
+      347,
+      1874
+     ]
+    ],
+    "drift_share_group": 0.1358,
+    "drift_share_rest": 0.1562,
+    "odds_ratio": 0.849,
+    "p": 0.5737
+   },
+   "any_vs_neither": {
+    "table_drift_nodrift": [
+     [
+      174,
+      1019
+     ],
+     [
+      195,
+      995
+     ]
+    ],
+    "drift_share_group": 0.1459,
+    "drift_share_rest": 0.1639,
+    "odds_ratio": 0.871,
+    "p": 0.2346
+   }
+  },
+  "all_items_haiku": {
+   "both_vs_notboth": {
+    "table_drift_nodrift": [
+     [
+      29,
+      170
+     ],
+     [
+      417,
+      2630
+     ]
+    ],
+    "drift_share_group": 0.1457,
+    "drift_share_rest": 0.1369,
+    "odds_ratio": 1.076,
+    "p": 0.7496
+   },
+   "any_vs_neither": {
+    "table_drift_nodrift": [
+     [
+      212,
+      1367
+     ],
+     [
+      234,
+      1433
+     ]
+    ],
+    "drift_share_group": 0.1343,
+    "drift_share_rest": 0.1404,
+    "odds_ratio": 0.95,
+    "p": 0.6463
+   }
+  },
+  "all_items_gemini": {
+   "both_vs_notboth": {
+    "table_drift_nodrift": [
+     [
+      55,
+      144
+     ],
+     [
+      1163,
+      1884
+     ]
+    ],
+    "drift_share_group": 0.2764,
+    "drift_share_rest": 0.3817,
+    "odds_ratio": 0.619,
+    "p": 0.0031
+   },
+   "any_vs_neither": {
+    "table_drift_nodrift": [
+     [
+      549,
+      1030
+     ],
+     [
+      669,
+      998
+     ]
+    ],
+    "drift_share_group": 0.3477,
+    "drift_share_rest": 0.4013,
+    "odds_ratio": 0.795,
+    "p": 0.0018
+   }
+  }
+ },
+ "alive_in_both": {
+  "cells": 199,
+  "disputed_cells": 37,
+  "consensus_drift_cells": 22,
+  "consensus_drift_idioms": 18,
+  "consensus_O_cells": 18,
+  "consensus_D_cells": 4,
+  "consensus_D_idioms": [
+   "一长一短",
+   "八方美人",
+   "横说竖说"
+  ],
+  "upper_bound_cells": 59,
+  "upper_bound_idioms": 50,
+  "consensus_drift_list": [
+   "ja-ko|八方美人|D",
+   "ja-ko|新陈代谢|O",
+   "ja-ko|试行错误|O",
+   "ja-ko|起死回生|O",
+   "zh-ja|一长一短|D",
+   "zh-ja|不可思议|O",
+   "zh-ja|以心传心|O",
+   "zh-ko|一长一短|D",
+   "zh-ko|三位一体|O",
+   "zh-ko|三皇五帝|O",
+   "zh-ko|不可思议|O",
+   "zh-ko|东西南北|O",
+   "zh-ko|五脏六腑|O",
+   "zh-ko|人事不省|O",
+   "zh-ko|单刀直入|O",
+   "zh-ko|各个击破|O",
+   "zh-ko|多多益善|O",
+   "zh-ko|新陈代谢|O",
+   "zh-ko|横说竖说|D",
+   "zh-ko|神经过敏|O",
+   "zh-ko|虚虚实实|O",
+   "zh-ko|起死回生|O"
+  ],
+  "disputed_share_alive_both": 0.1859
+ },
+ "disputed_vs_consensus_alive_both": {
+  "table": [
+   [
+    37,
+    826
+   ],
+   [
+    162,
+    2221
+   ]
+  ],
+  "odds_ratio": 0.614,
+  "p": 0.0079
+ }
+}

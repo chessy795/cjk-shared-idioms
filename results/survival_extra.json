@@ -1,0 +1,364 @@
+{
+ "curves": {
+  "zh_yt": [
+   {
+    "units": 1000000.0,
+    "heard_share": 0.0359,
+    "alive_share": 0.0041,
+    "alive_sd": 0.0005
+   },
+   {
+    "units": 2000000.0,
+    "heard_share": 0.0568,
+    "alive_share": 0.0112,
+    "alive_sd": 0.0005
+   },
+   {
+    "units": 4500000.0,
+    "heard_share": 0.0882,
+    "alive_share": 0.0291,
+    "alive_sd": 0.0002
+   }
+  ],
+  "zh_emilia": [
+   {
+    "units": 1000000.0,
+    "heard_share": 0.0566,
+    "alive_share": 0.0071,
+    "alive_sd": 0.0005
+   },
+   {
+    "units": 2000000.0,
+    "heard_share": 0.0875,
+    "alive_share": 0.0205,
+    "alive_sd": 0.0005
+   },
+   {
+    "units": 4500000.0,
+    "heard_share": 0.1283,
+    "alive_share": 0.0504,
+    "alive_sd": 0.0007
+   },
+   {
+    "units": 10000000.0,
+    "heard_share": 0.1681,
+    "alive_share": 0.0931,
+    "alive_sd": 0.0012
+   },
+   {
+    "units": 18000000.0,
+    "heard_share": 0.1947,
+    "alive_share": 0.1258,
+    "alive_sd": 0.0008
+   },
+   {
+    "units": 44000000.0,
+    "heard_share": 0.2329,
+    "alive_share": 0.1701,
+    "alive_sd": 0.0004
+   },
+   {
+    "units": 100000000.0,
+    "heard_share": 0.2681,
+    "alive_share": 0.204,
+    "alive_sd": 0.0005
+   },
+   {
+    "units": 200000000.0,
+    "heard_share": 0.2992,
+    "alive_share": 0.2312,
+    "alive_sd": 0.0005
+   },
+   {
+    "units": 400000000.0,
+    "heard_share": 0.3316,
+    "alive_share": 0.2605,
+    "alive_sd": 0.0
+   }
+  ],
+  "yue_yt": [
+   {
+    "units": 1000000.0,
+    "heard_share": 0.016,
+    "alive_share": 0.0009,
+    "alive_sd": 0.0001
+   },
+   {
+    "units": 2000000.0,
+    "heard_share": 0.0269,
+    "alive_share": 0.0032,
+    "alive_sd": 0.0001
+   }
+  ],
+  "ja_yt": [
+   {
+    "units": 1000000.0,
+    "heard_share": 0.0286,
+    "alive_share": 0.0017,
+    "alive_sd": 0.0004
+   },
+   {
+    "units": 2000000.0,
+    "heard_share": 0.0503,
+    "alive_share": 0.005,
+    "alive_sd": 0.0016
+   },
+   {
+    "units": 4500000.0,
+    "heard_share": 0.094,
+    "alive_share": 0.0168,
+    "alive_sd": 0.0023
+   },
+   {
+    "units": 10000000.0,
+    "heard_share": 0.1464,
+    "alive_share": 0.0458,
+    "alive_sd": 0.0026
+   },
+   {
+    "units": 18000000.0,
+    "heard_share": 0.1889,
+    "alive_share": 0.082,
+    "alive_sd": 0.0005
+   }
+  ],
+  "ko_yt": [
+   {
+    "units": 1000000.0,
+    "heard_share": 0.0246,
+    "alive_share": 0.0017,
+    "alive_sd": 0.0006
+   },
+   {
+    "units": 2000000.0,
+    "heard_share": 0.0402,
+    "alive_share": 0.0054,
+    "alive_sd": 0.0008
+   },
+   {
+    "units": 4500000.0,
+    "heard_share": 0.0647,
+    "alive_share": 0.0178,
+    "alive_sd": 0.0012
+   },
+   {
+    "units": 10000000.0,
+    "heard_share": 0.0894,
+    "alive_share": 0.0386,
+    "alive_sd": 0.001
+   },
+   {
+    "units": 18000000.0,
+    "heard_share": 0.1102,
+    "alive_share": 0.059,
+    "alive_sd": 0.0011
+   },
+   {
+    "units": 44000000.0,
+    "heard_share": 0.142,
+    "alive_share": 0.0904,
+    "alive_sd": 0.0003
+   }
+  ]
+ },
+ "trilateral_matched": {
+  "n": 446,
+  "by_corpus": {
+   "zh_emilia": [
+    {
+     "units": 4500000.0,
+     "alive_share": 0.1711,
+     "alive_sd": 0.0091
+    },
+    {
+     "units": 6750000.0,
+     "alive_share": 0.2332,
+     "alive_sd": 0.0114
+    },
+    {
+     "units": 9000000.0,
+     "alive_share": 0.2825,
+     "alive_sd": 0.0149
+    },
+    {
+     "units": 18000000.0,
+     "alive_share": 0.3904,
+     "alive_sd": 0.0101
+    }
+   ],
+   "ja_yt": [
+    {
+     "units": 4500000.0,
+     "alive_share": 0.0256,
+     "alive_sd": 0.0051
+    },
+    {
+     "units": 6750000.0,
+     "alive_share": 0.0374,
+     "alive_sd": 0.0071
+    },
+    {
+     "units": 9000000.0,
+     "alive_share": 0.052,
+     "alive_sd": 0.0037
+    },
+    {
+     "units": 18000000.0,
+     "alive_share": 0.0973,
+     "alive_sd": 0.0018
+    }
+   ],
+   "ko_yt": [
+    {
+     "units": 4500000.0,
+     "alive_share": 0.0484,
+     "alive_sd": 0.0105
+    },
+    {
+     "units": 6750000.0,
+     "alive_share": 0.0765,
+     "alive_sd": 0.0079
+    },
+    {
+     "units": 9000000.0,
+     "alive_share": 0.0948,
+     "alive_sd": 0.0073
+    },
+    {
+     "units": 18000000.0,
+     "alive_share": 0.1475,
+     "alive_sd": 0.0074
+    }
+   ],
+   "zh_yt": [
+    {
+     "units": 4500000.0,
+     "alive_share": 0.1363,
+     "alive_sd": 0.0026
+    }
+   ]
+  }
+ },
+ "cross_language_18M": {
+  "zh-ja": {
+   "n": 625,
+   "kappa_alive_mean": 0.117,
+   "mean_table": {
+    "00": 383.4,
+    "01": 16.1,
+    "10": 194.6,
+    "11": 30.9
+   },
+   "rho_counts_heard_both_mean": 0.211
+  },
+  "zh-ko": {
+   "n": 2600,
+   "kappa_alive_mean": 0.097,
+   "mean_table": {
+    "00": 1897.7,
+    "01": 43.1,
+    "10": 598.6,
+    "11": 60.6
+   },
+   "rho_counts_heard_both_mean": 0.333
+  },
+  "ja-ko": {
+   "n": 1123,
+   "kappa_alive_mean": 0.351,
+   "mean_table": {
+    "00": 904.9,
+    "01": 83.1,
+    "10": 75.1,
+    "11": 59.9
+   },
+   "rho_counts_heard_both_mean": 0.212
+  }
+ },
+ "mandarin_cantonese_matched": {
+  "units": 12409364,
+  "mean_table_mandarin_cantonese": {
+   "00": 32624.3,
+   "01": 269.5,
+   "10": 3136.7,
+   "11": 855.5
+  },
+  "note": "11 = both 3+ hits, 10 = Mandarin only, 01 = Cantonese only",
+  "shared_only": {
+   "n": 2779,
+   "00": 2135.1,
+   "01": 29.2,
+   "10": 458.9,
+   "11": 155.8
+  }
+ },
+ "shared_vs_only": {
+  "zh_yt": {
+   "shared_alive": 210,
+   "shared_n": 2779,
+   "only_alive": 900,
+   "only_n": 34107,
+   "odds_ratio": 3.02,
+   "or_ci95": [
+    2.58,
+    3.52
+   ],
+   "fisher_p": 4.8e-36
+  },
+  "zh_emilia": {
+   "shared_alive": 1390,
+   "shared_n": 2779,
+   "only_alive": 8223,
+   "only_n": 34107,
+   "odds_ratio": 3.15,
+   "or_ci95": [
+    2.91,
+    3.41
+   ],
+   "fisher_p": 2e-174
+  },
+  "yue_yt": {
+   "shared_alive": 68,
+   "shared_n": 2779,
+   "only_alive": 346,
+   "only_n": 34107,
+   "odds_ratio": 2.45,
+   "or_ci95": [
+    1.88,
+    3.18
+   ],
+   "fisher_p": 1.4e-09
+  },
+  "ja_yt": {
+   "shared_alive": 138,
+   "shared_n": 1302,
+   "only_alive": 54,
+   "only_n": 1021,
+   "odds_ratio": 2.12,
+   "or_ci95": [
+    1.53,
+    2.94
+   ],
+   "fisher_p": 3.1e-06
+  },
+  "ko_yt": {
+   "shared_alive": 189,
+   "shared_n": 1116,
+   "only_alive": 132,
+   "only_n": 1179,
+   "odds_ratio": 1.62,
+   "or_ci95": [
+    1.27,
+    2.05
+   ],
+   "fisher_p": 8.7e-05
+  }
+ },
+ "hkcancor": {
+  "chars": 165284,
+  "idiom_types_heard": 88,
+  "tokens": 112,
+  "types_also_heard_in_our_cantonese": 68,
+  "share_of_hkcancor_types_heard_in_ours": 0.773,
+  "share_alive_in_ours_among_hkcancor_types": 0.307
+ }
+}

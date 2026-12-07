@@ -1,0 +1,50 @@
+{
+ "title": "Shared on paper, apart in speech: Spoken survival and semantic drift of four-character idioms in Mandarin, Cantonese, Japanese and Korean (code and data)",
+ "upload_type": "dataset",
+ "description": "<p>Code and derived data for the preprint.</p><p>Chinese, Japanese and Korean share thousands of four-character idioms written with the same characters, and teaching often treats them as a free gift of transfer. We test that gift against speech by aligning the open idiom inventories of Mandarin (36,886 idioms), Japanese (2,323) and Korean (4,456) into 3,456 shared forms and counting every form in YouTube captions in Mandarin, Cantonese, Japanese and Korean and in 400 million characters of Mandarin in-the-wild speech, controlling for corpus size, spread across videos and idiom-teaching videos. Two language-model families, Claude Haiku 5.5 and Gemini 4 Hydrogen, label the meaning relation of 3,246 shared pairs from native dictionary definitions, with order-swap and mismatch controls. Shared idioms are two to three times as likely as language-only idioms to be alive in speech, and two published Mandarin norms replicate this. Survival barely transfers, since agreement on which idioms are alive is low across languages (κ = 0.10 to 0.35), and Cantonese speech keeps its own Hong Kong forms. The two judge families agree on controls but set the threshold for drift differently (κ = 0.39), so we report drift as a range of 13% to 38% of shared pairs. Drift is no more common among idioms people say than among those they do not. Of the pairs alive in both languages, 22 drift by consensus (18 idioms, only three of them different in core meaning), and speech confirms the difference for few of them. We release the aligned table, per-corpus norms, both families' labels and all code, without any caption text.</p><p>No caption, subtitle or transcript text is included, and Xinhua definitions are withheld. Code is MIT; data are CC BY-SA 4.0, except the Emilia-derived counts (CC BY-NC 4.0). See LICENSE-DATA.md.</p>",
+ "creators": [
+  {
+   "name": "Pang, Peter",
+   "affiliation": "Independent Researcher, Hong Kong",
+   "orcid": "0009-0006-5503-0604"
+  }
+ ],
+ "access_right": "open",
+ "license": "cc-by-sa-4.0",
+ "keywords": [
+  "four-character idioms",
+  "chengyu",
+  "yojijukugo",
+  "sajaseongeo",
+  "spoken frequency",
+  "semantic drift",
+  "false friends",
+  "Cantonese",
+  "lexical norms",
+  "LLM annotation"
+ ],
+ "language": "eng",
+ "version": "1.0.0",
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.24893396",
+   "relation": "references",
+   "resource_type": "publication-preprint"
+  },
+  {
+   "identifier": "10.5281/zenodo.24886482",
+   "relation": "references",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://github.com/chessy795/cjk-shared-idioms",
+   "relation": "isSupplementTo",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://huggingface.co/datasets/chessy795/cjk-shared-idioms",
+   "relation": "isSupplementedBy",
+   "scheme": "url"
+  }
+ ]
+}

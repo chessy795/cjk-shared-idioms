@@ -1,0 +1,16 @@
+{
+ "shared_ge2": 3456,
+ "pair_jako": 1123,
+ "pair_jako_nativedefs": 644,
+ "pair_zhko": 2600,
+ "pair_zhko_nativedefs": 2302,
+ "pair_zhja": 625,
+ "pair_zhja_nativedefs": 362,
+ "pair_zhja_endefs": 356,
+ "shared_3": 446,
+ "zh_idioms": 36886,
+ "ja_idioms": 2323,
+ "ko_idioms": 4456,
+ "ko_via_urimalsaem_only": 2161,
+ "rows_fold_diff": 313
+}

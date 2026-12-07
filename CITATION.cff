@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the preprint and this repository."
+title: "Shared on paper, apart in speech: Spoken survival and semantic drift of four-character idioms in Mandarin, Cantonese, Japanese and Korean (code and data)"
+type: dataset
+authors:
+  - family-names: Pang
+    given-names: Peter
+    affiliation: "Independent Researcher, Hong Kong"
+    orcid: "https://orcid.org/0009-0006-5503-0604"
+version: "1.0.0"
+date-released: "2026-12-07"
+doi: 10.5281/zenodo.24923220
+repository-code: "https://github.com/chessy795/cjk-shared-idioms"
+license: CC-BY-SA-4.0
+keywords:
+  - "four-character idioms"
+  - "chengyu"
+  - "yojijukugo"
+  - "sajaseongeo"
+  - "spoken frequency"
+  - "semantic drift"
+  - "false friends"
+  - "Cantonese"
+  - "lexical norms"
+  - "LLM annotation"
+preferred-citation:
+  type: article
+  title: "Shared on paper, apart in speech: Spoken survival and semantic drift of four-character idioms in Mandarin, Cantonese, Japanese and Korean"
+  authors:
+    - family-names: Pang
+      given-names: Peter
+      orcid: "https://orcid.org/0009-0006-5503-0604"
+  year: 2026
+  status: preprint

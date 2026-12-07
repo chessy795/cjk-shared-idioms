@@ -1,0 +1,243 @@
+{
+ "zh_yt": {
+  "lang_inventory": "zh",
+  "units": 4657007,
+  "pooled_units": 0,
+  "units_unfiltered": 4752710,
+  "videos": 1995,
+  "explainer_videos_dropped": 20,
+  "inventory": 36886,
+  "heard_any": 3304,
+  "alive": 1110,
+  "alive_share": 0.0301,
+  "alive_unfiltered": 1145,
+  "shared_n": 2779,
+  "shared_alive": 210,
+  "shared_alive_share": 0.0756,
+  "only_n": 34107,
+  "only_alive": 900,
+  "only_alive_share": 0.0264,
+  "heldout_confirm_rate": 0.7656,
+  "heldout_confirm_sd": 0.0187,
+  "heldout_zeroA_heard_in_B": 0.0289,
+  "matched_alive_share_mean": 0.0292,
+  "matched_alive_share_ci": [
+   0.0289,
+   0.0295
+  ]
+ },
+ "zh_emilia": {
+  "lang_inventory": "zh",
+  "units": 400543862,
+  "pooled_units": 0,
+  "units_unfiltered": 409267798,
+  "videos": 516786,
+  "explainer_videos_dropped": 5154,
+  "inventory": 36886,
+  "heard_any": 12233,
+  "alive": 9613,
+  "alive_share": 0.2606,
+  "alive_unfiltered": 9777,
+  "shared_n": 2779,
+  "shared_alive": 1390,
+  "shared_alive_share": 0.5002,
+  "only_n": 34107,
+  "only_alive": 8223,
+  "only_alive_share": 0.2411,
+  "heldout_confirm_rate": 0.9646,
+  "heldout_confirm_sd": 0.0016,
+  "heldout_zeroA_heard_in_B": 0.047,
+  "matched_alive_share_mean": 0.0507,
+  "matched_alive_share_ci": [
+   0.0489,
+   0.0528
+  ]
+ },
+ "yue_yt": {
+  "lang_inventory": "zh",
+  "units": 12409364,
+  "pooled_units": 9415852,
+  "units_unfiltered": 12430952,
+  "videos": 1032,
+  "explainer_videos_dropped": 9,
+  "inventory": 36886,
+  "heard_any": 2803,
+  "alive": 414,
+  "alive_share": 0.0112,
+  "alive_unfiltered": 423,
+  "shared_n": 2779,
+  "shared_alive": 68,
+  "shared_alive_share": 0.0245,
+  "only_n": 34107,
+  "only_alive": 346,
+  "only_alive_share": 0.0101,
+  "heldout_confirm_rate": 0.5976,
+  "heldout_confirm_sd": 0.0398,
+  "heldout_zeroA_heard_in_B": 0.0132,
+  "matched_alive_share_mean": null,
+  "matched_alive_share_ci": null
+ },
+ "ja_yt": {
+  "lang_inventory": "ja",
+  "units": 18204954,
+  "pooled_units": 0,
+  "units_unfiltered": 18321239,
+  "videos": 14134,
+  "explainer_videos_dropped": 27,
+  "inventory": 2323,
+  "heard_any": 440,
+  "alive": 192,
+  "alive_share": 0.0827,
+  "alive_unfiltered": 198,
+  "shared_n": 1302,
+  "shared_alive": 138,
+  "shared_alive_share": 0.106,
+  "only_n": 1021,
+  "only_alive": 54,
+  "only_alive_share": 0.0529,
+  "heldout_confirm_rate": 0.8137,
+  "heldout_confirm_sd": 0.0216,
+  "heldout_zeroA_heard_in_B": 0.0552,
+  "matched_alive_share_mean": 0.0187,
+  "matched_alive_share_ci": [
+   0.0155,
+   0.0222
+  ]
+ },
+ "ko_yt": {
+  "lang_inventory": "ko",
+  "units": 44733408,
+  "pooled_units": 0,
+  "units_unfiltered": 45401986,
+  "videos": 29329,
+  "explainer_videos_dropped": 116,
+  "inventory": 4456,
+  "heard_any": 635,
+  "alive": 405,
+  "alive_share": 0.0909,
+  "alive_unfiltered": 420,
+  "shared_n": 1116,
+  "shared_alive": 189,
+  "shared_alive_share": 0.1694,
+  "only_n": 1179,
+  "only_alive": 132,
+  "only_alive_share": 0.112,
+  "ko_homophone_flagged": 154,
+  "alive_nonhomophone": 386,
+  "alive_share_nonhomophone": 0.0897,
+  "heldout_confirm_rate": 0.9216,
+  "heldout_confirm_sd": 0.0118,
+  "heldout_zeroA_heard_in_B": 0.027,
+  "matched_alive_share_mean": 0.0186,
+  "matched_alive_share_ci": [
+   0.0157,
+   0.0214
+  ]
+ },
+ "zh_news": {
+  "units": 12418885,
+  "inventory": 36886,
+  "heard_any": 7249,
+  "ge3": 4071
+ },
+ "ja_news": {
+  "units": 47745136,
+  "inventory": 2323,
+  "heard_any": 557,
+  "ge3": 347
+ },
+ "ko_news": {
+  "units": 46947651,
+  "inventory": 4456,
+  "heard_any": 621,
+  "ge3": 434
+ },
+ "yue_forum": {
+  "units": 7665100,
+  "inventory": 36886,
+  "heard_any": 3927,
+  "ge3": 1678
+ },
+ "agreement": {
+  "zh_yt~zh_emilia (Mandarin, two independent spoken sources)": {
+   "rho": 0.553,
+   "n": 12295
+  },
+  "zh_yt~zh_news": {
+   "rho": 0.302,
+   "n": 7670
+  },
+  "zh_emilia~zh_news": {
+   "rho": 0.689,
+   "n": 12742
+  },
+  "zh_emilia~yue_yt (Mandarin vs Cantonese speech)": {
+   "rho": 0.436,
+   "n": 12380
+  },
+  "zh_yt~yue_yt": {
+   "rho": -0.057,
+   "n": 4512
+  },
+  "yue_yt~yue_forum": {
+   "rho": 0.221,
+   "n": 4620
+  },
+  "ja_yt~ja_news": {
+   "rho": 0.372,
+   "n": 657
+  },
+  "ko_yt~ko_news": {
+   "rho": 0.486,
+   "n": 788
+  }
+ },
+ "cross_language": {
+  "zh-ja": {
+   "n": 625,
+   "both_alive": 42,
+   "zh_only": 351,
+   "ja_only": 5,
+   "neither": 227,
+   "rho_zipf_heard_either": 0.157,
+   "n_heard_either": 459
+  },
+  "zh-ko": {
+   "n": 2600,
+   "both_alive": 122,
+   "zh_only": 1179,
+   "ko_only": 31,
+   "neither": 1268,
+   "rho_zipf_heard_either": 0.075,
+   "n_heard_either": 1580
+  },
+  "ja-ko": {
+   "n": 1123,
+   "both_alive": 76,
+   "ja_only": 59,
+   "ko_only": 135,
+   "neither": 853,
+   "rho_zipf_heard_either": -0.044,
+   "n_heard_either": 442
+  },
+  "mandarin-cantonese": {
+   "n": 36886,
+   "both_alive": 383,
+   "mandarin_only": 9230,
+   "cantonese_only": 31,
+   "neither": 27242
+  },
+  "mandarin_yt-cantonese": {
+   "n": 36886,
+   "both_alive": 188,
+   "mandarin_only": 922,
+   "cantonese_only": 226,
+   "neither": 35550
+  }
+ },
+ "trilateral": {
+  "n": 446,
+  "alive_all_three": 30,
+  "alive_all_four_incl_cantonese": 4
+ }
+}
